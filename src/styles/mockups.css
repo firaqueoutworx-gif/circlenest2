@@ -1,0 +1,89 @@
+/* Realistic smartphone mockup styling */
+.cn-phone-frame {
+  position: relative;
+  border-radius: 44px;
+  padding: 10px;
+  background: linear-gradient(155deg, #2b243b 0%, #171321 55%, #0e0b16 100%);
+  box-shadow:
+    0 32px 64px -18px rgba(36, 19, 68, 0.34),
+    0 12px 28px -10px rgba(23, 21, 34, 0.20),
+    inset 0 1px 1px rgba(255, 255, 255, 0.22),
+    inset 0 -1px 2px rgba(0, 0, 0, 0.6);
+}
+
+.cn-phone-frame-light {
+  background: linear-gradient(155deg, #ffffff 0%, #f1ecf8 55%, #e3dbf0 100%);
+  box-shadow:
+    0 30px 60px -18px rgba(66, 32, 128, 0.20),
+    0 10px 24px -8px rgba(23, 21, 34, 0.08),
+    inset 0 1px 1px rgba(255, 255, 255, 0.95),
+    inset 0 -1px 2px rgba(112, 71, 215, 0.14);
+}
+
+.cn-phone-screen {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 35px;
+  overflow: hidden;
+  background: #FAF9FD;
+  display: flex;
+  flex-direction: column;
+}
+
+.cn-phone-island {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 82px;
+  height: 22px;
+  border-radius: 999px;
+  background: #0e0b16;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 8px;
+}
+
+.cn-phone-camera {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 35% 35%, #4a3d72 0%, #161124 70%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.cn-phone-side-btn {
+  position: absolute;
+  width: 3px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #3c3352 0%, #1b1627 100%);
+}
+
+.cn-app-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.cn-app-scroll {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (max-width: 640px) {
+  .cn-phone-frame {
+    border-radius: 36px;
+    padding: 8px;
+  }
+
+  .cn-phone-screen {
+    border-radius: 29px;
+  }
+
+  .cn-phone-island {
+    width: 68px;
+    height: 18px;
+    top: 8px;
+  }
+}

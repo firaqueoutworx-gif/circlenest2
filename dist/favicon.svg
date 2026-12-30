@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="cnFavGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#422080"/>
+      <stop offset="52%" stop-color="#7047D7"/>
+      <stop offset="100%" stop-color="#A98BFA"/>
+    </linearGradient>
+    <linearGradient id="cnFavRing" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#E9E5F1" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#cnFavGrad)"/>
+  <circle cx="32" cy="32" r="19" stroke="url(#cnFavRing)" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="92 28" transform="rotate(-38 32 32)"/>
+  <circle cx="32" cy="32" r="11.5" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="56 18" transform="rotate(142 32 32)"/>
+  <circle cx="32" cy="32" r="4.2" fill="#FFFFFF"/>
+</svg>

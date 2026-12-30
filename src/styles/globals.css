@@ -1,0 +1,119 @@
+@import "tailwindcss";
+@import "./design-tokens.css";
+@import "./mockups.css";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Manrope", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-cn-primary: #7047D7;
+  --color-cn-deep: #422080;
+  --color-cn-dark: #241344;
+  --color-cn-accent: #A98BFA;
+  --color-cn-lavender: #F3EEFF;
+  --color-cn-bg: #FAF9FD;
+  --color-cn-text: #171522;
+  --color-cn-muted: #6D687C;
+  --color-cn-border: #E9E5F1;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--cn-font-sans);
+    background-color: var(--cn-bg);
+    color: var(--cn-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--cn-bg);
+    color: var(--cn-text);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--cn-primary);
+    outline-offset: 2px;
+  }
+}
+
+/* Utilities */
+.text-gradient-brand {
+  background: var(--cn-gradient-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-gradient-brand {
+  background: var(--cn-gradient-brand);
+}
+
+.bg-gradient-cta {
+  background: var(--cn-gradient-cta);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.glass-dark {
+  background: rgba(36, 19, 68, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.card-elevated {
+  background: #ffffff;
+  border: 1px solid var(--cn-border);
+  box-shadow: var(--cn-shadow-sm);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.28s ease;
+}
+
+.card-elevated:hover {
+  box-shadow: var(--cn-shadow-md);
+  border-color: var(--cn-border-strong);
+}
+
+.bg-grid-subtle {
+  background-image:
+    linear-gradient(to right, rgba(112, 71, 215, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(112, 71, 215, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 100;
+  background: var(--cn-deep);
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
